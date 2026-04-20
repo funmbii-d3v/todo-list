@@ -1,0 +1,54 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    font-size: 115%;
+    background-color: azure;
+}
+.body{
+    display: flex;
+    justify-content: center;
+}
+.task-manager{
+    background-color: white;
+    padding: 30px;
+    margin-top: 25vh;
+    border-radius: 12px;
+}
+.bar{
+    display: flex;
+    padding: 15px;
+    justify-content: space-evenly;
+}
+h1{
+    color: blue;
+}
+button, input{
+    cursor: pointer;
+}
+input{
+    border-radius: 12px;
+    border: blue;
+    padding: 5px 10px;
+    margin-right: 15px;
+}
+.tasks{
+    display: flex;
+    padding: 15px;
+    justify-content: space-between;
+}
+.add-task, .remove{
+    color: white;
+    border-radius: 12px;
+    border: none;
+}
+.add-task{
+    background-color: blue;
+    padding: 8px 10px;
+}
+.remove button{
+    padding: 7.5px;
+    background-color: red;
+}
